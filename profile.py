@@ -1,5 +1,5 @@
 name=input('What is your name')
-age=input("How old are you&")
+age=input("How old are you?")
 country=input("What country in you live?")
 profession=input("What is your profession?")
 print("--- PROFILE ---")
