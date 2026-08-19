@@ -9,3 +9,19 @@ This repository contains my Python, QA and automation learning projects.
 - Installed VS Code
 - Created my first Python program
 - Learned basic Git commands
+
+## Day 2
+
+Topics covered:
+
+- Variables
+- Strings
+- Integers
+- Floats
+- Booleans
+- User input
+- Type conversion
+- Comparison operators
+- If / elif / else
+- Basic logical operators
+- Order calculator project
