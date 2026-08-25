@@ -29,3 +29,19 @@ Topics covered:
 - Basic logical operators
 - Order calculator project
  master
+
+## Day 3
+
+Topics covered:
+
+- Python lists
+- List indexes
+- append / remove / pop
+- for loops
+- for + if
+- Counters
+- Dictionaries
+- Lists of dictionaries
+- Basic data analysis
+- QA test result analysis
+- HTTP status analysis
