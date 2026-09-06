@@ -45,3 +45,19 @@ Topics covered:
 - Basic data analysis
 - QA test result analysis
 - HTTP status analysis
+
+## Day 4
+
+Topics covered:
+
+- Python functions
+- def
+- Function calls
+- Parameters and arguments
+- return
+- print vs return
+- Boolean functions
+- Functions with loops
+- Functions with dictionaries
+- Basic validators
+- QA test runner
